@@ -6,7 +6,9 @@ The current plan is to use the Processing IDE to interactively view the schemati
 
 # Licensing, Copyright and Trademarks
 
-This is a free and open-source software being developed and released under GPLv3 license. It is provided on an AS-IS basis and no warranties are made to the usefulness, correctness or completeness of this software.
+This is a free and open-source software being developed and released under GPLv3 license. It is provided on an AS-IS basis and no warranties are made to the usefulness, correctness or completeness of this software. To view a copy of this license, visit http://www.gnu.org/copyleft/gpl.html
+
+The project documentation is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC). To view a copy of this license, visit http://creativecommons.org/licenses/by-nc/4.0/.
 
 The copyright to this project are owned by Aakash Sahai, NDroit Systems LLC and other contributors, a list of which can be found in the repository.
 
